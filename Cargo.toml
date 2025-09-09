@@ -1,0 +1,11 @@
+[package]
+name = "display-manager-test"
+version = "0.1.0"
+edition = "2024"
+
+[profile.dev]
+panic = "unwind"
+
+[dependencies]
+windows = { version = "0.62", features = ["Foundation", "Foundation_Numerics", "Devices_Display_Core"] }
+tokio = { version = "1", features = ["full"] }
